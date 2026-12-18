@@ -1,0 +1,19 @@
+[package]
+name = "always-trust"
+version = "0.3.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sunbird-sdk = { git = "https://github.com/sunbird-tools/sunbird", rev = "f215d3acb6178fdba9d79081217a8113791be3b1" }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "z"
+strip = true

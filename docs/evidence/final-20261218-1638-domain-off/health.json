@@ -1,0 +1,309 @@
+{
+  "patches": [
+    {
+      "name": "access_gate",
+      "kind": "critical"
+    },
+    {
+      "name": "notification_gate",
+      "kind": "feature"
+    },
+    {
+      "name": "build_expiry",
+      "kind": "feature"
+    },
+    {
+      "name": "gpui",
+      "kind": "critical"
+    },
+    {
+      "name": "settings",
+      "kind": "critical"
+    },
+    {
+      "name": "restart",
+      "kind": "feature"
+    },
+    {
+      "name": "staff",
+      "kind": "feature"
+    },
+    {
+      "name": "targeted_redraw",
+      "kind": "feature"
+    },
+    {
+      "name": "gpui_shortcuts",
+      "kind": "feature"
+    },
+    {
+      "name": "ctrl_enter",
+      "kind": "feature"
+    },
+    {
+      "name": "modal_dismiss",
+      "kind": "feature"
+    },
+    {
+      "name": "notices",
+      "kind": "feature"
+    },
+    {
+      "name": "modal",
+      "kind": "critical"
+    },
+    {
+      "name": "context_menu",
+      "kind": "feature"
+    },
+    {
+      "name": "gif_menu",
+      "kind": "feature"
+    },
+    {
+      "name": "completions",
+      "kind": "feature"
+    },
+    {
+      "name": "double_click",
+      "kind": "feature"
+    },
+    {
+      "name": "clients",
+      "kind": "feature"
+    },
+    {
+      "name": "user_settings",
+      "kind": "feature"
+    },
+    {
+      "name": "voice",
+      "kind": "feature"
+    },
+    {
+      "name": "mark_read",
+      "kind": "feature"
+    },
+    {
+      "name": "gpui_actions",
+      "kind": "feature"
+    },
+    {
+      "name": "builtin_commands",
+      "kind": "feature"
+    },
+    {
+      "name": "accessories",
+      "kind": "feature"
+    },
+    {
+      "name": "profile_roles",
+      "kind": "feature"
+    },
+    {
+      "name": "members",
+      "kind": "feature"
+    },
+    {
+      "name": "profiles",
+      "kind": "feature"
+    },
+    {
+      "name": "channels",
+      "kind": "feature"
+    },
+    {
+      "name": "headers",
+      "kind": "feature"
+    },
+    {
+      "name": "unread_badge",
+      "kind": "feature"
+    },
+    {
+      "name": "counts",
+      "kind": "feature"
+    },
+    {
+      "name": "server_tooltip",
+      "kind": "feature"
+    },
+    {
+      "name": "folder_icons",
+      "kind": "feature"
+    },
+    {
+      "name": "server_list",
+      "kind": "feature"
+    },
+    {
+      "name": "dm_list",
+      "kind": "feature"
+    },
+    {
+      "name": "avatar_viewer",
+      "kind": "feature"
+    },
+    {
+      "name": "favorite_media",
+      "kind": "feature"
+    },
+    {
+      "name": "icons",
+      "kind": "feature"
+    },
+    {
+      "name": "composer",
+      "kind": "feature"
+    },
+    {
+      "name": "composer_buttons",
+      "kind": "feature"
+    },
+    {
+      "name": "gif_picker",
+      "kind": "feature"
+    },
+    {
+      "name": "user_panel",
+      "kind": "feature"
+    },
+    {
+      "name": "spotify",
+      "kind": "feature"
+    },
+    {
+      "name": "sidebar",
+      "kind": "feature"
+    },
+    {
+      "name": "forward",
+      "kind": "feature"
+    },
+    {
+      "name": "user_link",
+      "kind": "feature"
+    },
+    {
+      "name": "reactions",
+      "kind": "feature"
+    },
+    {
+      "name": "super_reactions",
+      "kind": "feature"
+    },
+    {
+      "name": "toolbar",
+      "kind": "feature"
+    },
+    {
+      "name": "badges",
+      "kind": "feature"
+    },
+    {
+      "name": "emoji",
+      "kind": "feature"
+    },
+    {
+      "name": "sticker",
+      "kind": "feature"
+    },
+    {
+      "name": "gif_paste",
+      "kind": "feature"
+    },
+    {
+      "name": "voice_join",
+      "kind": "feature"
+    },
+    {
+      "name": "stream",
+      "kind": "feature"
+    },
+    {
+      "name": "codecs",
+      "kind": "feature"
+    },
+    {
+      "name": "message_fade",
+      "kind": "feature"
+    },
+    {
+      "name": "call_buttons",
+      "kind": "feature"
+    },
+    {
+      "name": "call_idle_dm",
+      "kind": "feature"
+    },
+    {
+      "name": "call_idle_afk",
+      "kind": "feature"
+    },
+    {
+      "name": "sound_volume",
+      "kind": "feature"
+    },
+    {
+      "name": "gpui_font",
+      "kind": "feature"
+    },
+    {
+      "name": "mana_theme",
+      "kind": "feature"
+    },
+    {
+      "name": "gpui_theme",
+      "kind": "feature"
+    },
+    {
+      "name": "element_rules",
+      "kind": "feature"
+    },
+    {
+      "name": "window_frames",
+      "kind": "feature"
+    },
+    {
+      "name": "os_redraw",
+      "kind": "feature"
+    },
+    {
+      "name": "gateway",
+      "kind": "critical"
+    },
+    {
+      "name": "ready",
+      "kind": "feature"
+    },
+    {
+      "name": "discord",
+      "kind": "critical"
+    },
+    {
+      "name": "gateway_send",
+      "kind": "feature"
+    },
+    {
+      "name": "dispatch_observers",
+      "kind": "feature"
+    },
+    {
+      "name": "optimistic_delete",
+      "kind": "feature"
+    },
+    {
+      "name": "pending_delete",
+      "kind": "feature"
+    },
+    {
+      "name": "message",
+      "kind": "feature"
+    }
+  ],
+  "window_seen": true,
+  "modal_rendered": false,
+  "drawn_slots": [
+    "server-list"
+  ]
+}

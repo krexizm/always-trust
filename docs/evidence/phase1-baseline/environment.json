@@ -1,0 +1,11 @@
+{
+    "RunLabel":  "phase1-baseline",
+    "CapturedAtUtc":  "2026-12-18T15:01:20.7008620Z",
+    "PowerShellVersion":  "5.1.26100.10248",
+    "SunbirdVersion":  "2026.12.17.1810-f215d3acb",
+    "SunbirdVersionFile":  "2026.12.17.1810-f215d3acb",
+    "DiscordExeName":  "Discord.exe",
+    "DiscordFileVersion":  "2.0.101321 / 2.0.101321",
+    "StatusReachable":  true,
+    "PluginEntryPresent":  false
+}

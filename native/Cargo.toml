@@ -1,0 +1,27 @@
+[package]
+name = "always-trust-native"
+version = "0.2.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+phoenix-hook = { git = "https://github.com/sunbird-tools/sunbird", rev = "f215d3acb6178fdba9d79081217a8113791be3b1" }
+phoenix-sigs = { git = "https://github.com/sunbird-tools/sunbird", rev = "f215d3acb6178fdba9d79081217a8113791be3b1" }
+
+[dev-dependencies]
+phoenix-sigs = { git = "https://github.com/sunbird-tools/sunbird", rev = "f215d3acb6178fdba9d79081217a8113791be3b1", features = ["file"] }
+
+[patch."https://github.com/sunbird-tools/sunhook"]
+sunhook-sys = { path = "sunhook-sys-stub" }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "z"
+strip = true
+panic = "unwind"

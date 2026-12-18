@@ -1,0 +1,117 @@
+{
+    "RunLabel":  "uninstall-20261218-1649-absent",
+    "CapturedAtUtc":  "2026-12-18T15:49:42.4686661Z",
+    "ToolWasmTools":  true,
+    "RepoFiles":  [
+                      {
+                          "Path":  ".gitignore",
+                          "Bytes":  25,
+                          "Sha256":  "c6401268d3ab6090a91af1d47b6ffb6f1a9e5ba924d58c635960a32a36c090ec"
+                      },
+                      {
+                          "Path":  "AGENTS.md",
+                          "Bytes":  43925,
+                          "Sha256":  "cd9b8e2bb4899632e0ae46ff60e463a9392339b7d7623f454ba9aca1dd2e2ecf"
+                      },
+                      {
+                          "Path":  "build.ps1",
+                          "Bytes":  4452,
+                          "Sha256":  "4ab725cf7f0004637b52c5d90db52675d71eef89dfdcb2abbb955b8cc48a2900"
+                      },
+                      {
+                          "Path":  "Cargo.lock",
+                          "Bytes":  9470,
+                          "Sha256":  "cc0570fb3555adf8572d192c446fcc55ed4ec212abae02085afb984a610ebd26"
+                      },
+                      {
+                          "Path":  "Cargo.toml",
+                          "Bytes":  337,
+                          "Sha256":  "bbd1b3c051aef8d7287a9c80891da289d58fe8ea2f949c8f9f0b908cb4b37e13"
+                      },
+                      {
+                          "Path":  "deploy.ps1",
+                          "Bytes":  5345,
+                          "Sha256":  "e9a08a746bf249c1934481547c0029568cf77b848be72823d4689184c782d4d2"
+                      },
+                      {
+                          "Path":  "dist/always-trust.wasm",
+                          "Bytes":  88991,
+                          "Sha256":  "d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0"
+                      },
+                      {
+                          "Path":  "dist/always-trust-native.dll",
+                          "Bytes":  549888,
+                          "Sha256":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"
+                      },
+                      {
+                          "Path":  "docs/RESEARCH.md",
+                          "Bytes":  54432,
+                          "Sha256":  "6a5cf26f72e0d90f697244cf4cdb951629ea011e884156aa6a37f7f9350daa16"
+                      },
+                      {
+                          "Path":  "docs/VERIFICATION.md",
+                          "Bytes":  62008,
+                          "Sha256":  "8fd6944b6855d16f896b54e00006f6c4514ecb1945ea0ac54d8cc9e16cc83b9a"
+                      },
+                      {
+                          "Path":  "LICENSE",
+                          "Bytes":  35149,
+                          "Sha256":  "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+                      },
+                      {
+                          "Path":  "native/Cargo.lock",
+                          "Bytes":  3900,
+                          "Sha256":  "8545c34c9ee874225d796674dc0d757560a725280638185b5c306974c32fd498"
+                      },
+                      {
+                          "Path":  "native/Cargo.toml",
+                          "Bytes":  735,
+                          "Sha256":  "9f6be24aa0e0b5fa358aebf1e94bb7f20d52210896902f4dc36e69adbd097a1e"
+                      },
+                      {
+                          "Path":  "native/src/derive.rs",
+                          "Bytes":  33124,
+                          "Sha256":  "021b6fc4056bc07f8d0dad4c8962d5a3a90bfb3d360ea85a85e91d88a6c17b41"
+                      },
+                      {
+                          "Path":  "native/src/lib.rs",
+                          "Bytes":  45961,
+                          "Sha256":  "9059b43c283521d431d868f7411bfd958744bfc7d8544629c690f1c52e4cfc33"
+                      },
+                      {
+                          "Path":  "native/sunhook-sys-stub/Cargo.toml",
+                          "Bytes":  109,
+                          "Sha256":  "1d1024a606b8a9993c70fbce79c020cf0b557877ad3c7545eed71779f3fd49bc"
+                      },
+                      {
+                          "Path":  "native/sunhook-sys-stub/src/lib.rs",
+                          "Bytes":  1019,
+                          "Sha256":  "30a9c61eb36a182ffef0d26ddee744e8bef00e9656efb3b8095f06fa61d601f2"
+                      },
+                      {
+                          "Path":  "NOTES.md",
+                          "Bytes":  66768,
+                          "Sha256":  "f75a20fe9ad73c32f765ce7c91aba66d7b50cd225892fe6468c1c907b52135a2"
+                      },
+                      {
+                          "Path":  "README.md",
+                          "Bytes":  15113,
+                          "Sha256":  "30f91b577f626a77efa563c953122acec9da7613b923d99c560a662bb750aa24"
+                      },
+                      {
+                          "Path":  "src/lib.rs",
+                          "Bytes":  12431,
+                          "Sha256":  "9de4c835da23feaf70288591a09bf17811b05fdf2ddd36fcae82f8d6cb517722"
+                      },
+                      {
+                          "Path":  "src/pure.rs",
+                          "Bytes":  4051,
+                          "Sha256":  "95cf289a756466eb15aca16615c2490e816e179e6469ec580c5407bf38bb8f72"
+                      },
+                      {
+                          "Path":  "tools/selfcheck.rs",
+                          "Bytes":  3618,
+                          "Sha256":  "06b56acb85202c89c9f34c2d6303767a1a1b49e07240a3d40ba62064e01fbbb2"
+                      }
+                  ]
+}

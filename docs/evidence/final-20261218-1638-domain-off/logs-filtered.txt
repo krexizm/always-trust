@@ -1,0 +1,25 @@
+# host /logs filtered by pattern: always-trust|always trust|always-trust-native (max 120 lines, token redacted)
+# host matched: 13
+16:41:04 [INFO] phoenix started on C:\Users\Krexizm\AppData\Local\DiscordPhoenix\app\Discord.exe (no build ID), plugins: ["always-trust", "clear-urls", "favorite-anything", "fix-embeds", "gif-provider-switcher", "global-badges", "image-zoom", "message-logger", "no-ads", "no-f1", "no-telemetry", "quick-delete", "read-all", "reverse-image-search", "server-info", "spotify-controls", "view-icons", "wh...[truncated]
+16:41:04 [INFO] [always-trust] fingerprint: api=v1 sunbird=0.8.5.0 file=Discord.exe path=C:\Users\Krexizm\AppData\Local\DiscordPhoenix\app\Discord.exe version=2.0.101321 image_base=0x7ff746da1000 image_end=0x7ff764cd7bd4 image_size=0x1df36bd4 parts_base=0x7ff746da1000 module_base=0x7ff746da0000 code_fnv1a64=0x6e3e3986fdf4bf4d hashed_bytes=0x800000 platform=windows
+16:41:04 [INFO] [always-trust] file: derived rva=0xaec3480 size=0x61c anchor=source:markup/src/suspicious_download.rs callers=6 host_const=true literal=true
+16:41:04 [INFO] [always-trust] domain: derived open_checked_rva=0xf125452 open_anchor=source:ops-chat/src/masked_links.rs+calls_classifier loader_rva=0xf125396 loader_anchor=strs:libdiscord.masked_link.trusted slot=0x16662db8 slots=5 loader_candidates=4 domain_pred_rva=0xf132833 domain_size=0xc9 domain_anchor=larger_bool_caller_of_loader(allowlist_adapter) protocol_pred_rva=0xf132af3 protocol_size...[truncated]
+16:41:04 [INFO] [always-trust] guild_delete: derived rva=0x2886ee0 size=0x28c shim_rva=0x27f3ec0 anchor=source:delete_guild.rs+literal:delete_guild::DeleteGuildModal
+16:41:04 [INFO] [always-trust] file: status=PASS anchor=source:markup/src/suspicious_download.rs hook=installed target_rva=0xaec3480 orig=0x7ff6ddb70b00
+16:41:04 [INFO] [always-trust] domain: status=PASS anchor=larger_bool_caller_of_loader(allowlist_adapter) open_checked_rva=0xf125452 loader_rva=0xf125396 domain_pred_rva=0xf132833 protocol_pred_rva=0xf132af3 hook=installed target_rva=0xf132833 orig=0x7ff6ddb70c00
+16:41:04 [INFO] [always-trust] guild_delete: status=PASS anchor=source:delete_guild.rs+literal:delete_guild::DeleteGuildModal hook=installed target_rva=0x2886ee0 shim_rva=0x27f3ec0 orig=0x7ff6ddb70d00
+16:41:04 [INFO] [always-trust] self-test: PASS relay_jumps=ok options_wire=ok none_layout=ok guild_id=ok command_wire=ok
+16:41:04 [INFO] [always-trust] loaded native library C:\Users\Krexizm\AppData\Local\DiscordPhoenix\sunbird\native\719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07.dll
+16:41:04 [INFO] [always-trust] native bridge loaded (library 1)
+16:41:04 [INFO] [always-trust] options: domain=false file=true noDeleteSafety=true confirmModal=true
+16:41:04 [INFO] [always-trust] native status: file=PASS domain=PASS guild_delete=PASS file_rva=0xaec3480 domain_rva=0xf132833 guild_delete_rva=0x2886ee0 file_hook=1 domain_hook=1 guild_delete_hook=1 file_hits=0 domain_hits=0 guild_delete_hits=0 guild_delete_enqueued=0 options=0,1,1,1
+# storage/always-trust-native.log bytes=1657 (pattern '.', max 120 lines, token redacted)
+fingerprint: api=v1 sunbird=0.8.5.0 file=Discord.exe path=C:\Users\Krexizm\AppData\Local\DiscordPhoenix\app\Discord.exe version=2.0.101321 image_base=0x7ff746da1000 image_end=0x7ff764cd7bd4 image_size=0x1df36bd4 parts_base=0x7ff746da1000 module_base=0x7ff746da0000 code_fnv1a64=0x6e3e3986fdf4bf4d hashed_bytes=0x800000 platform=windows
+file: derived rva=0xaec3480 size=0x61c anchor=source:markup/src/suspicious_download.rs callers=6 host_const=true literal=true
+domain: derived open_checked_rva=0xf125452 open_anchor=source:ops-chat/src/masked_links.rs+calls_classifier loader_rva=0xf125396 loader_anchor=strs:libdiscord.masked_link.trusted slot=0x16662db8 slots=5 loader_candidates=4 domain_pred_rva=0xf132833 domain_size=0xc9 domain_anchor=larger_bool_caller_of_loader(allowlist_adapter) protocol_pred_rva=0xf132af3 protocol_size=0x66
+guild_delete: derived rva=0x2886ee0 size=0x28c shim_rva=0x27f3ec0 anchor=source:delete_guild.rs+literal:delete_guild::DeleteGuildModal
+file: status=PASS anchor=source:markup/src/suspicious_download.rs hook=installed target_rva=0xaec3480 orig=0x7ff6ddb70b00
+domain: status=PASS anchor=larger_bool_caller_of_loader(allowlist_adapter) open_checked_rva=0xf125452 loader_rva=0xf125396 domain_pred_rva=0xf132833 protocol_pred_rva=0xf132af3 hook=installed target_rva=0xf132833 orig=0x7ff6ddb70c00
+guild_delete: status=PASS anchor=source:delete_guild.rs+literal:delete_guild::DeleteGuildModal hook=installed target_rva=0x2886ee0 shim_rva=0x27f3ec0 orig=0x7ff6ddb70d00
+self-test: PASS relay_jumps=ok options_wire=ok none_layout=ok guild_id=ok command_wire=ok
+options: domain=false file=true noDeleteSafety=true confirmModal=true

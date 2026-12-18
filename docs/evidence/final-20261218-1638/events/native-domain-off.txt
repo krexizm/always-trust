@@ -1,0 +1,2 @@
+﻿[events] limit=20 match='native'
+[events] traces=0

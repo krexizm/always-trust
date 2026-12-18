@@ -1,0 +1,25 @@
+{
+    "TimestampUtc":  "2026-12-18T15:20:59.1904272Z",
+    "Discord":  [
+                    {
+                        "Id":  90752,
+                        "ParentId":  92656,
+                        "HasWindow":  false,
+                        "StartTicks":  "639331989284872875"
+                    },
+                    {
+                        "Id":  92656,
+                        "ParentId":  91488,
+                        "HasWindow":  true,
+                        "StartTicks":  "639331989243829729"
+                    }
+                ],
+    "DiscordCount":  2,
+    "MainWindowPids":  [
+                           92656
+                       ],
+    "CrashHandlers":  [
+
+                      ],
+    "CrashHandlerCount":  0
+}

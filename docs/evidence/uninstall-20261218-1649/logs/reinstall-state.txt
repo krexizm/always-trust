@@ -1,0 +1,22 @@
+﻿=== digest comparison ===
+pre         plugins=88aa4d4880aa5bf1aa049dee81089a9a92e8dd58ba8b524c2552bf3c25474e28 native=fdeb6189fdc2c0fb360578cb8fe2d98be12529f1719f17a647b4d2196b13e2cd
+absent      plugins=88aa4d4880aa5bf1aa049dee81089a9a92e8dd58ba8b524c2552bf3c25474e28 native=fdeb6189fdc2c0fb360578cb8fe2d98be12529f1719f17a647b4d2196b13e2cd
+reinstalled plugins=88aa4d4880aa5bf1aa049dee81089a9a92e8dd58ba8b524c2552bf3c25474e28 native=fdeb6189fdc2c0fb360578cb8fe2d98be12529f1719f17a647b4d2196b13e2cd
+pluginsDigest same pre/absent/reinstalled: True
+nativeDigest same pre/absent/reinstalled: True
+=== reinstalled plugin state ===
+plugin: always-trust version=0.3.0 enabled=True supported=True error=
+settings: domain=True,file=True,noDeleteSafety=True,confirmModal=True
+nativeJson libraries=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07 running=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+installed file matches pin=True matches dist=True
+plugins.json settingsTarget present: False
+=== raw config ===
+native.json: {"spotify-controls":{"libraries":["b7f5f42330c1a5e35b2c661f0c00826b4add461bf05fcdeca21b34f7bf59e7c0"],"running":["b7f5f42330c1a5e35b2c661f0c00826b4add461bf05fcdeca21b34f7bf59e7c0"]},"who-reacted":{"libraries":["5675c99ed530e059dbcd497779cd3b88aa9b40fc974991c78394c0a2fe0c78af"],"running":["5675c99ed530e059dbcd497779cd3b88aa9b40fc974991c78394c0a2fe0c78af"]},"always-trust":{"libraries":["719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"],"running":["719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"]}}
+plugins.json: {"disabled":["platform-spoof"],"enabled":[],"settings":{"fix-embeds":{"customInstagramDomain":"oginstagram.com","instagramDomain":"custom"},"platform-spoof":{"platform":"console"},"spotify-controls":{"useSpotifyUris":true}},"staff":true,"remote_shell":false}
+=== files remaining (always-trust owned) ===
+present: <data>\plugins\always-trust.wasm bytes=88991 sha256=d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0
+present: <data>\native\719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07.dll bytes=549888 sha256=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+present: <data>\storage\always-trust-native.log bytes=1656 sha256=1b5d4d401df04975168f2665f7829f6d0a9261522adf3798d6fa41385b6b575f
+absent: <data>\native\b4ab381686c9472379484ac060382a88b8e502e305398b3a0e7ccdb0e68d6723.dll
+=== other plugins ===
+status plugin count=19; always-trust present=True; errors=0

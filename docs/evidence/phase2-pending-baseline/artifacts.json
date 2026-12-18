@@ -1,0 +1,72 @@
+{
+    "RunLabel":  "phase2-pending-baseline",
+    "CapturedAtUtc":  "2026-12-18T15:20:59.2029089Z",
+    "ToolWasmTools":  true,
+    "RepoFiles":  [
+                      {
+                          "Path":  "AGENTS.md",
+                          "Bytes":  43925,
+                          "Sha256":  "cd9b8e2bb4899632e0ae46ff60e463a9392339b7d7623f454ba9aca1dd2e2ecf"
+                      },
+                      {
+                          "Path":  "build.ps1",
+                          "Bytes":  2813,
+                          "Sha256":  "5e8bfdca0bcf5556c91d51bc0e8d64522e9aa4ce706d0c868113f6355ad8136e"
+                      },
+                      {
+                          "Path":  "Cargo.lock",
+                          "Bytes":  9470,
+                          "Sha256":  "528a920a33ac7dc64d6964a636235eae67684c6462676e58f63a587cf660b8f4"
+                      },
+                      {
+                          "Path":  "Cargo.toml",
+                          "Bytes":  337,
+                          "Sha256":  "f9779c960435fdb166419eff636e7dbe05bbfbceab0193bbcf60796336446f5f"
+                      },
+                      {
+                          "Path":  "deploy.ps1",
+                          "Bytes":  6587,
+                          "Sha256":  "5956c9a8426753aa0b708363a30331a69172bfd13eb6c2ae9e6d07aadc02b243"
+                      },
+                      {
+                          "Path":  "dist/always-trust.wasm",
+                          "Bytes":  36003,
+                          "Sha256":  "79c76b889ca067cfbfb09d07a3ef0f6459ac78e3375d9734b6ca949d0a53f8a4"
+                      },
+                      {
+                          "Path":  "docs/RESEARCH.md",
+                          "Bytes":  54432,
+                          "Sha256":  "6a5cf26f72e0d90f697244cf4cdb951629ea011e884156aa6a37f7f9350daa16"
+                      },
+                      {
+                          "Path":  "docs/VERIFICATION.md",
+                          "Bytes":  42554,
+                          "Sha256":  "0032a8f906458753df1f372c06fce902cb63b0837bb870290d482fa99f74be98"
+                      },
+                      {
+                          "Path":  "NOTES.md",
+                          "Bytes":  48096,
+                          "Sha256":  "e8928c4f8039a5d1e1d0cb26dc6c9c36fcd0847194762c2816ae3328dee46b2f"
+                      },
+                      {
+                          "Path":  "README.md",
+                          "Bytes":  4306,
+                          "Sha256":  "0f66c0a70c0576e82f4524b2f94bed5283a68007df4daf58cabaf1d3bab47b37"
+                      },
+                      {
+                          "Path":  "src/lib.rs",
+                          "Bytes":  2409,
+                          "Sha256":  "a7d8dd487359d0298e98a90be09bf5290ccbfd49bfd7dbe8ddf0a6a06ad709d5"
+                      },
+                      {
+                          "Path":  "src/pure.rs",
+                          "Bytes":  2695,
+                          "Sha256":  "89691d638854a182ed12b68d7ea1d4fe35dddfb2a3fc1e9806ee93ccaa1f9b2f"
+                      },
+                      {
+                          "Path":  "tools/selfcheck.rs",
+                          "Bytes":  2366,
+                          "Sha256":  "f1c385ba911f1461589fc55a6f0de42a57a206765037323778b251da0d31fde1"
+                      }
+                  ]
+}

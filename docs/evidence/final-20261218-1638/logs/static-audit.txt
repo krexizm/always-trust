@@ -1,0 +1,34 @@
+﻿=== hardcoded RVA constants from this build (expect none in src/native) ===
+none
+=== hex literals >= 0x1000 in src/native (excluding target) ===
+native\src\derive.rs:26: const OPEN_CHECKED_MAX_SIZE: usize = 0x1400;
+native\src\lib.rs:383: if addr < 0x10000 || addr >= 0x0000_8000_0000_0000 || len == 0 || len > 0x1000 {
+native\src\lib.rs:402: if addr < 0x10000 || addr >= 0x0000_8000_0000_0000 {
+native\src\lib.rs:419: const MEM_COMMIT: u32 = 0x1000;
+native\src\lib.rs:430: if base != 0 && (0x140000000..0x150000000).contains(&addr) {
+native\src\lib.rs:431: base + (addr - 0x140000000)
+native\src\lib.rs:476: if target < 0x10000 || visited.contains(&target) || !is_executable(target) {
+native\src\lib.rs:533: hash = hash.wrapping_mul(0x0100_0000_01B3);
+native\src\lib.rs:540: let mut hash = 0xCBF2_9CE4_8422_2325u64;
+native\src\lib.rs:562: const FIXED_SIGNATURE: u32 = 0xFEEF_04BD;
+native\src\lib.rs:673: high & 0xFFFF,
+native\src\lib.rs:675: low & 0xFFFF
+native\src\lib.rs:855: if relay_target(0x1000, &rel32) != Some(0x1015) {
+native\src\lib.rs:861: mov_jmp[2..10].copy_from_slice(&0x0000_7ff6_1234_5678u64.to_le_bytes());
+native\src\lib.rs:864: if relay_target(0x2000, &mov_jmp) != Some(0x0000_7ff6_1234_5678) {
+native\src\lib.rs:1196: let module_base = parts.base.wrapping_sub(0x1000);
+native\src\lib.rs:1365: assert_eq!(relay_target(0x1000, &rel32), Some(0x1015));
+native\src\lib.rs:1370: mov_jmp[2..10].copy_from_slice(&0x0000_7ff6_1234_5678u64.to_le_bytes());
+native\src\lib.rs:1374: relay_target(0x2000, &mov_jmp),
+native\src\lib.rs:1375: Some(0x0000_7ff6_1234_5678)
+native\src\lib.rs:1378: static SLOT: TestAtomicUsize = TestAtomicUsize::new(0x0000_7ff9_8765_4321);
+native\src\lib.rs:1388: assert_eq!(relay_target(0x3000, &[0x90; 16]), None);
+=== build/version dispatch patterns ===
+native\src\lib.rs:692: if unsafe { GetFileVersionInfoW(name.as_ptr(), 0, size, data.as_mut_ptr().cast()) } == 0 {
+=== panic/unwrap/expect in native/src ===
+native\src\derive.rs:882: let data = std::fs::read(&exe).expect("read Discord.exe");
+native\src\derive.rs:884: .expect("parse PE");
+native\src\derive.rs:888: let classifier = derive_classifier(&index).expect("derive classifier");
+native\src\derive.rs:899: derive_domain(&index, Some(classifier.start)).expect("derive domain predicate");
+native\src\derive.rs:922: let guild_delete = derive_guild_delete_handler(&index).expect("derive guild delete handler");
+native\src\derive.rs:940: derive_guild_delete_fallback(&index, &source_spans).expect("derive guild delete fallback");

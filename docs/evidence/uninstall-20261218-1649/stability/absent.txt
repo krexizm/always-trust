@@ -1,0 +1,29 @@
+﻿{
+    "CapturedAtUtc":  "2026-12-18T15:49:47.8503421Z",
+    "BaselineFile":  "processes.json",
+    "WaitSeconds":  3,
+    "Discord":  [
+                    {
+                        "Id":  164112,
+                        "ParentId":  164548,
+                        "HasWindow":  false,
+                        "StartTicks":  "639332057757763554"
+                    },
+                    {
+                        "Id":  164548,
+                        "ParentId":  163860,
+                        "HasWindow":  true,
+                        "StartTicks":  "639332057710204254"
+                    }
+                ],
+    "DiscordCount":  2,
+    "MainWindowPids":  [
+                           164548
+                       ],
+    "CrashHandlerCount":  0,
+    "Problems":  [
+
+                 ],
+    "Pass":  true
+}
+[PASS] stability: Discord alive, no restart, no crash handler

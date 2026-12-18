@@ -1,0 +1,3 @@
+﻿[host] pattern='always-trust|always trust|always-trust-native' matched=0 (max 30; token redacted)
+[host] no matching lines
+[files] no storage/always-trust*.log files

@@ -1,0 +1,11 @@
+{
+    "RunLabel":  "uninstall-20261218-1649-pre",
+    "CapturedAtUtc":  "2026-12-18T15:49:02.2966382Z",
+    "PowerShellVersion":  "5.1.26100.10248",
+    "SunbirdVersion":  "2026.12.17.1810-f215d3acb",
+    "SunbirdVersionFile":  "2026.12.17.1810-f215d3acb",
+    "DiscordExeName":  "Discord.exe",
+    "DiscordFileVersion":  "2.0.101321 / 2.0.101321",
+    "StatusReachable":  true,
+    "PluginEntryPresent":  true
+}

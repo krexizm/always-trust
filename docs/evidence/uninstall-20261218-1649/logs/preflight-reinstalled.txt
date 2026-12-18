@@ -1,0 +1,33 @@
+﻿[PASS] token-file: present (bytes=32, contents not read into output)
+[PASS] debug-shell/status: HTTP 200
+[INFO] sunbird-version: 2026.12.17.1810-f215d3acb
+[PASS] sunbird-rev-match: Cargo.toml rev f215d3acb617... matches running build f215d3acb
+[PASS] sunbird-version-file: matches /status version
+[INFO] discord-binary: Discord.exe FileVersion/ProductVersion=2.0.101321 / 2.0.101321
+[PASS] plugin/error: null
+[PASS] plugin/enabled: true
+[PASS] plugin/supported: true
+[INFO] plugin/version: 0.3.0 author=zt, Trwy
+[PASS] setting/domain: boolean default true
+[PASS] setting/file: boolean default true
+[PASS] setting/noDeleteSafety: boolean default true
+[PASS] setting/confirmModal: boolean default true
+[PASS] debug-shell/health: patches=75 critical=6 window_seen=False modal_rendered=False
+[PASS] debug-shell/eval: {"ok":1,"phoenixKeys":23}
+[PASS] processes/discord: count=2 mainWindowPids=164312
+[PASS] processes/crash-handler: absent
+[INFO] toolchain/cargo: present
+[INFO] toolchain/rustc: present
+[INFO] toolchain/python: present
+[PASS] toolchain/wasm-tools: present (wasm-tools.exe)
+[INFO] artifact/dist-wasm: bytes=88991 sha256=d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0
+[INFO] native/source: native/Cargo.toml present
+[PASS] native/wrapper-pin: src/lib.rs NATIVE_DLL_SHA256=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+[INFO] native/dist-dll: dist/always-trust-native.dll bytes=549888 sha256=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+[PASS] native/dist-vs-pin: dist DLL sha256 matches wrapper NATIVE_DLL_SHA256
+[INFO] native/native-json: always-trust entry libraries=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07 running=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+[INFO] native/installed: native/719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07.dll exists=True actual=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07 matchesPin=True
+[PASS] native/hash-checks: installed DLL hashes, native.json entry and wrapper pin agree
+[INFO] logs/host-always-trust: lines=13
+[PASS] native/log-file: storage/always-trust-native.log bytes=1656 sha256=1b5d4d401df04975168f2665f7829f6d0a9261522adf3798d6fa41385b6b575f
+RESULT: preflight passed (warnings may still need review)

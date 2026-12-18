@@ -1,0 +1,24 @@
+﻿   Compiling memchr v2.8.4
+   Compiling lazy_static v1.5.1
+   Compiling sunhook-sys v0.1.0 (C:\Users\Krexizm\Desktop\sunbird project\AlwaysTrust\native\sunhook-sys-stub)
+   Compiling phoenix-sigs v0.8.5 (https://github.com/sunbird-tools/sunbird?rev=f215d3acb6178fdba9d79081217a8113791be3b1#f215d3ac)
+   Compiling serde_core v1.0.230
+   Compiling phoenix-hook v0.8.5 (https://github.com/sunbird-tools/sunbird?rev=f215d3acb6178fdba9d79081217a8113791be3b1#f215d3ac)
+   Compiling serde v1.0.230
+   Compiling flub v0.1.0
+   Compiling iced-x86 v1.22.0
+   Compiling object v0.41.1
+   Compiling always-trust-native v0.2.0 (C:\Users\Krexizm\Desktop\sunbird project\AlwaysTrust\native)
+    Finished `release` profile [optimized] target(s) in 1m 53s
+     Running unittests src\lib.rs (target\release\build\always-trust-native/c055161ca9816dfe\out\always_trust_native-c055161ca9816dfe.exe)
+
+running 6 tests
+test derive::tests::helper_patterns ... ok
+test tests::follows_relay_jump_encodings ... ok
+test tests::guild_delete_queue_protocol ... ok
+test tests::options_defaults_and_roundtrip ... ok
+test tests::pure_helpers_pass_selfcheck ... ok
+test derive::tests::derives_on_installed_build ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.81s
+

@@ -1,0 +1,41 @@
+{
+    "RunLabel":  "final-20261218-1638-file-off",
+    "CapturedAtUtc":  "2026-12-18T15:43:11.7770728Z",
+    "Files":  [
+                  {
+                      "Name":  "environment.json",
+                      "Bytes":  423,
+                      "Sha256":  "0a15d466d198e4889a35b243fdc701157a026164ce3553befc646e44b78997df"
+                  },
+                  {
+                      "Name":  "plugin-state.json",
+                      "Bytes":  8259,
+                      "Sha256":  "f036053b5e03bfe32d75b96d17a040aa1a54a98c9574d7bff8a9b011b967b84d"
+                  },
+                  {
+                      "Name":  "processes.json",
+                      "Bytes":  770,
+                      "Sha256":  "59ab0a276eeb4852b7565cf13709d7486ba673e2bebab47e2571b99d28c0676c"
+                  },
+                  {
+                      "Name":  "artifacts.json",
+                      "Bytes":  5296,
+                      "Sha256":  "20ee757ab3d177d60558416e9d7fde0cc64d05e9f5107c49906222d572b17678"
+                  },
+                  {
+                      "Name":  "health.json",
+                      "Bytes":  4991,
+                      "Sha256":  "3ee041d195a95f4a4be5fed5700c5c1f280ecd2bfd7c400f87e28cc58f758724"
+                  },
+                  {
+                      "Name":  "logs-filtered.txt",
+                      "Bytes":  4948,
+                      "Sha256":  "2a8cef8363a88a179ce0b6cb048cbdd949f226d8b252ab3d4f0769d782c18e4a"
+                  },
+                  {
+                      "Name":  "events.json",
+                      "Bytes":  3041,
+                      "Sha256":  "df87d548f111a6cdf48ad01728cea6d537a10a4135e92407f4594f9ee81390fc"
+                  }
+              ]
+}

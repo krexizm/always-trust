@@ -1,0 +1,23 @@
+﻿=== pre-removal hashes ===
+native.json sha256=f9273052ea7747c869e3a856be39f65e9b6010fb2e37da11e270ab6544a76bd8
+plugins.json sha256=7e2af5ef2e879ca33adc39d59df5cec3a5b8d81d944c89fec8387492c060a2cc
+present: <data>\plugins\always-trust.wasm bytes=88991 sha256=d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0
+present: <data>\native\719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07.dll bytes=549888 sha256=719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+present: <data>\storage\always-trust-native.log bytes=1656 sha256=1b5d4d401df04975168f2665f7829f6d0a9261522adf3798d6fa41385b6b575f
+=== stopping Phoenix processes ===
+stopping PID 104932 Discord
+stopping PID 159172 Discord
+remaining Discord/crash processes after wait: 0
+=== removing only always-trust owned files ===
+removed: <data>\plugins\always-trust.wasm
+removed: <data>\native\719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07.dll
+removed: <data>\storage\always-trust-native.log
+=== editing native.json (textual removal of always-trust entry only) ===
+native.json after: {"spotify-controls":{"libraries":["b7f5f42330c1a5e35b2c661f0c00826b4add461bf05fcdeca21b34f7bf59e7c0"],"running":["b7f5f42330c1a5e35b2c661f0c00826b4add461bf05fcdeca21b34f7bf59e7c0"]},"who-reacted":{"libraries":["5675c99ed530e059dbcd497779cd3b88aa9b40fc974991c78394c0a2fe0c78af"],"running":["5675c99ed530e059dbcd497779cd3b88aa9b40fc974991c78394c0a2fe0c78af"]}}
+=== editing plugins.json (textual removal of settings.always-trust only) ===
+plugins.json after: {"disabled":["platform-spoof"],"enabled":[],"settings":{"fix-embeds":{"customInstagramDomain":"oginstagram.com","instagramDomain":"custom"},"platform-spoof":{"platform":"console"},"spotify-controls":{"useSpotifyUris":true}},"staff":true,"remote_shell":false}
+=== post-removal hashes ===
+native.json sha256=7473f4d969ec574a1e21f87e9351d228a92ced3568da6cd3a9f156a5cf9b4366
+plugins.json sha256=a71959e96660eadf7df1539f1b137562d26a1a3315e5588170afc3945c6eb5ce
+=== remaining always-trust files under data dir ===
+none

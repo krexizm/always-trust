@@ -1,0 +1,54 @@
+{
+    "RunLabel":  "uninstall-20261218-1649-absent",
+    "CapturedAtUtc":  "2026-12-18T15:49:41.6880112Z",
+    "statusEntry":  {
+
+                    },
+    "data":  {
+                 "pluginsJson":  {
+                                     "disabledIncludesTarget":  false,
+                                     "enabledIncludesTarget":  false,
+                                     "settingsTarget":  null,
+                                     "pluginCountDisabled":  1,
+                                     "pluginCountEnabled":  0,
+                                     "otherEntriesDigest":  "88aa4d4880aa5bf1aa049dee81089a9a92e8dd58ba8b524c2552bf3c25474e28"
+                                 },
+                 "nativeJson":  {
+                                    "present":  false,
+                                    "otherEntriesDigest":  "fdeb6189fdc2c0fb360578cb8fe2d98be12529f1719f17a647b4d2196b13e2cd"
+                                },
+                 "livePluginWasm":  {
+                                        "Present":  false
+                                    },
+                 "distFiles":  [
+                                   {
+                                       "Path":  "dist/always-trust.wasm",
+                                       "Bytes":  88991,
+                                       "Sha256":  "d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0"
+                                   },
+                                   {
+                                       "Path":  "dist/always-trust-native.dll",
+                                       "Bytes":  549888,
+                                       "Sha256":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"
+                                   }
+                               ],
+                 "native":  {
+                                "nativeSourcePresent":  true,
+                                "wrapperPin":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07",
+                                "distDlls":  [
+                                                 {
+                                                     "Path":  "dist/always-trust-native.dll",
+                                                     "Bytes":  549888,
+                                                     "Sha256":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"
+                                                 }
+                                             ],
+                                "logFiles":  [
+
+                                             ],
+                                "hashProblems":  [
+                                                     "native.json has no always-trust entry"
+                                                 ],
+                                "NativeExpected":  true
+                            }
+             }
+}

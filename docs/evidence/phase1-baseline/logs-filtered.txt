@@ -1,0 +1,2 @@
+# /logs filtered by pattern: always-trust|always trust (max 120 lines, token redacted)
+# matched: 0

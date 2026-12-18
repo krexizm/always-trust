@@ -1,0 +1,29 @@
+{
+    "RunLabel":  "phase1-baseline",
+    "CapturedAtUtc":  "2026-12-18T15:01:20.7331346Z",
+    "statusEntry":  {
+
+                    },
+    "data":  {
+                 "pluginsJson":  {
+                                     "disabledIncludesTarget":  false,
+                                     "enabledIncludesTarget":  false,
+                                     "settingsTarget":  null,
+                                     "pluginCountDisabled":  1,
+                                     "pluginCountEnabled":  0
+                                 },
+                 "nativeJson":  {
+                                    "present":  false
+                                },
+                 "livePluginWasm":  {
+                                        "Present":  false
+                                    },
+                 "distFiles":  [
+                                   {
+                                       "Path":  "dist/always-trust.wasm",
+                                       "Bytes":  36003,
+                                       "Sha256":  "79c76b889ca067cfbfb09d07a3ef0f6459ac78e3375d9734b6ca949d0a53f8a4"
+                                   }
+                               ]
+             }
+}

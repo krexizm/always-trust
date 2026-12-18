@@ -1,0 +1,3 @@
+# host /logs filtered by pattern: always-trust|always trust|always-trust-native (max 120 lines, token redacted)
+# host matched: 0
+# storage/always-trust*.log: none

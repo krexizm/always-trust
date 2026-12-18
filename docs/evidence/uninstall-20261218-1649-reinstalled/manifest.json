@@ -1,0 +1,41 @@
+{
+    "RunLabel":  "uninstall-20261218-1649-reinstalled",
+    "CapturedAtUtc":  "2026-12-18T15:50:27.5329887Z",
+    "Files":  [
+                  {
+                      "Name":  "environment.json",
+                      "Bytes":  430,
+                      "Sha256":  "3327cb19b937a0921c684716b53bf35faf785e8158ac16e87da89f0d792e0f25"
+                  },
+                  {
+                      "Name":  "plugin-state.json",
+                      "Bytes":  8055,
+                      "Sha256":  "d28989dcca920f2fa78f0728e5bed998ab6ab05ab04a5b16cf3effc729d5db22"
+                  },
+                  {
+                      "Name":  "processes.json",
+                      "Bytes":  770,
+                      "Sha256":  "b4c0b1ea00181d3798fb65da97508f66dca60ac0a53ab4b48f19443d14e8821d"
+                  },
+                  {
+                      "Name":  "artifacts.json",
+                      "Bytes":  5797,
+                      "Sha256":  "dc765304ee34517e49c3c76a2af0687f519ecb513b752d01ada3bfe8f00ea558"
+                  },
+                  {
+                      "Name":  "health.json",
+                      "Bytes":  4971,
+                      "Sha256":  "82259ede84bfd80790b3eae2e63a2256e7edd79e3b9b971f03621314b23ad032"
+                  },
+                  {
+                      "Name":  "logs-filtered.txt",
+                      "Bytes":  4793,
+                      "Sha256":  "71e5b24187e032518ef518e523fafc332f93a54d84b5ce45d1f6e8c6824adc32"
+                  },
+                  {
+                      "Name":  "events.json",
+                      "Bytes":  3129,
+                      "Sha256":  "f7c6380d87701ba27c37d07867b4c3f62d07b5bd3738ef7cc47ceb48be540c19"
+                  }
+              ]
+}

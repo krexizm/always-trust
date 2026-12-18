@@ -1,0 +1,119 @@
+{
+    "RunLabel":  "final-20261218-1638-baseline",
+    "CapturedAtUtc":  "2026-12-18T15:38:44.4486434Z",
+    "statusEntry":  {
+                        "name":  "always-trust",
+                        "enabled":  true,
+                        "supported":  true,
+                        "installed":  true,
+                        "error":  null,
+                        "version":  "0.2.0",
+                        "author":  "zt, Trwy",
+                        "description":  "Removes the annoying untrusted domain and suspicious file popup",
+                        "settings":  [
+                                         {
+                                             "key":  "domain",
+                                             "title":  "Remove untrusted domain popup",
+                                             "description":  "Remove the untrusted domain popup when opening links",
+                                             "type":  "switch",
+                                             "value":  true
+                                         },
+                                         {
+                                             "key":  "file",
+                                             "title":  "Remove dangerous download popup",
+                                             "description":  "Remove the \u0027Potentially Dangerous Download\u0027 popup when opening links",
+                                             "type":  "switch",
+                                             "value":  true
+                                         },
+                                         {
+                                             "key":  "noDeleteSafety",
+                                             "title":  "Remove server deletion safety",
+                                             "description":  "Removes the enter server name requirement when deleting a server",
+                                             "type":  "switch",
+                                             "value":  true
+                                         },
+                                         {
+                                             "key":  "confirmModal",
+                                             "title":  "Delete server confirmation",
+                                             "description":  "Should a \"are you sure you want to delete\" modal be shown?",
+                                             "type":  "switch",
+                                             "value":  true
+                                         }
+                                     ],
+                        "permissions":  [
+                                            {
+                                                "label":  "Native code",
+                                                "value":  "native"
+                                            }
+                                        ]
+                    },
+    "data":  {
+                 "pluginsJson":  {
+                                     "disabledIncludesTarget":  false,
+                                     "enabledIncludesTarget":  false,
+                                     "settingsTarget":  null,
+                                     "pluginCountDisabled":  1,
+                                     "pluginCountEnabled":  0,
+                                     "otherEntriesDigest":  "88aa4d4880aa5bf1aa049dee81089a9a92e8dd58ba8b524c2552bf3c25474e28"
+                                 },
+                 "nativeJson":  {
+                                    "libraries":  [
+                                                      "b4ab381686c9472379484ac060382a88b8e502e305398b3a0e7ccdb0e68d6723"
+                                                  ],
+                                    "running":  [
+                                                    "b4ab381686c9472379484ac060382a88b8e502e305398b3a0e7ccdb0e68d6723"
+                                                ],
+                                    "files":  [
+                                                  {
+                                                      "Hash":  "b4ab381686c9472379484ac060382a88b8e502e305398b3a0e7ccdb0e68d6723",
+                                                      "FileExists":  true,
+                                                      "ActualSha256":  "b4ab381686c9472379484ac060382a88b8e502e305398b3a0e7ccdb0e68d6723",
+                                                      "HashMatchesFileName":  true,
+                                                      "MatchesWrapperPin":  false,
+                                                      "MatchesDistDll":  false
+                                                  }
+                                              ],
+                                    "otherEntriesDigest":  "fdeb6189fdc2c0fb360578cb8fe2d98be12529f1719f17a647b4d2196b13e2cd"
+                                },
+                 "livePluginWasm":  {
+                                        "Present":  true,
+                                        "Bytes":  62044,
+                                        "Sha256":  "c49983409b626a901381dce577f05fcf756dbd7b72b9cba21cd82782c6052862"
+                                    },
+                 "distFiles":  [
+                                   {
+                                       "Path":  "dist/always-trust.wasm",
+                                       "Bytes":  88991,
+                                       "Sha256":  "d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0"
+                                   },
+                                   {
+                                       "Path":  "dist/always-trust-native.dll",
+                                       "Bytes":  549888,
+                                       "Sha256":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"
+                                   }
+                               ],
+                 "native":  {
+                                "nativeSourcePresent":  true,
+                                "wrapperPin":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07",
+                                "distDlls":  [
+                                                 {
+                                                     "Path":  "dist/always-trust-native.dll",
+                                                     "Bytes":  549888,
+                                                     "Sha256":  "719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07"
+                                                 }
+                                             ],
+                                "logFiles":  [
+                                                 {
+                                                     "Name":  "always-trust-native.log",
+                                                     "Bytes":  1372,
+                                                     "Sha256":  "836e5078ad38b58a4f0af803fc67859777acd3d263c3288a726867251933c610",
+                                                     "LastWriteUtc":  "2026-12-18T15:35:09.4253576Z"
+                                                 }
+                                             ],
+                                "hashProblems":  [
+                                                     "native.json hash b4ab381686c9472379484ac060382a88b8e502e305398b3a0e7ccdb0e68d6723 != wrapper pin"
+                                                 ],
+                                "NativeExpected":  true
+                            }
+             }
+}

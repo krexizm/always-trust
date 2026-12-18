@@ -1,0 +1,45 @@
+{
+    "RunLabel":  "phase2-pending-baseline",
+    "CapturedAtUtc":  "2026-12-18T15:20:58.1979143Z",
+    "statusEntry":  {
+
+                    },
+    "data":  {
+                 "pluginsJson":  {
+                                     "disabledIncludesTarget":  false,
+                                     "enabledIncludesTarget":  false,
+                                     "settingsTarget":  null,
+                                     "pluginCountDisabled":  1,
+                                     "pluginCountEnabled":  0,
+                                     "otherEntriesDigest":  "88aa4d4880aa5bf1aa049dee81089a9a92e8dd58ba8b524c2552bf3c25474e28"
+                                 },
+                 "nativeJson":  {
+                                    "present":  false,
+                                    "otherEntriesDigest":  "fdeb6189fdc2c0fb360578cb8fe2d98be12529f1719f17a647b4d2196b13e2cd"
+                                },
+                 "livePluginWasm":  {
+                                        "Present":  false
+                                    },
+                 "distFiles":  [
+                                   {
+                                       "Path":  "dist/always-trust.wasm",
+                                       "Bytes":  36003,
+                                       "Sha256":  "79c76b889ca067cfbfb09d07a3ef0f6459ac78e3375d9734b6ca949d0a53f8a4"
+                                   }
+                               ],
+                 "native":  {
+                                "nativeSourcePresent":  false,
+                                "wrapperPin":  null,
+                                "distDlls":  [
+
+                                             ],
+                                "logFiles":  [
+
+                                             ],
+                                "hashProblems":  [
+
+                                                 ],
+                                "NativeExpected":  false
+                            }
+             }
+}

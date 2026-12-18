@@ -1,0 +1,13 @@
+﻿    Finished `release` profile [optimized] target(s) in 0.22s
+native sha256: 719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+    Finished `release` profile [optimized] target(s) in 0.26s
+selfcheck ok
+wasm sha256: d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0
+built: C:\Users\Krexizm\Desktop\sunbird project\AlwaysTrust\dist\always-trust.wasm
+built native: C:\Users\Krexizm\Desktop\sunbird project\AlwaysTrust\dist\always-trust-native.dll
+wasm sha256: d06e65b097de62a4fb7f0dda1e24b56870f9d16c57ab81e1ca35f583d5ffcdf0
+native sha256: 719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07
+installed native: C:\Users\Krexizm\AppData\Local\DiscordPhoenix\sunbird\native\719a29c3f8c96a20d7fe1d54cf9d656af0ca82c0db5ad9cf033b87ff4ce60f07.dll
+native.json updated for always-trust
+installed: C:\Users\Krexizm\AppData\Local\DiscordPhoenix\sunbird\plugins\always-trust.wasm
+Reload the plugin or restart Sunbird to load the new build.
